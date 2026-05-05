@@ -47,7 +47,16 @@ Datasets can be found [here](https://zenodo.org/records/16880877)
 
 ## 📄 Citation
 
-If you use this work in your research, please cite the corresponding paper (link coming soon).
+If you use this work in your research, please cite the corresponding paper. 
+
+@InProceedings{Hogstedt_2025_ICCV,
+    author    = {H{\o}gstedt, Espen Uri and Schellewald, Christian and Stahl, Annette and Mester, Rudolf},
+    title     = {A Multi-purpose Tracking Framework for Salmon Welfare Monitoring in Challenging Environments},
+    booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV) Workshops},
+    month     = {October},
+    year      = {2025},
+    pages     = {2153-2162}
+}
 
 ## 📬 Contact
 
